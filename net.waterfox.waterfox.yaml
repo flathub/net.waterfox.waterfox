@@ -46,8 +46,6 @@ modules:
       - type: archive
         only-arches: [x86_64]
         url: https://cdn.waterfox.com/waterfox/releases/6.7.10/Linux_x86_64/waterfox-6.7.10.tar.bz2
-        url: 
-          https://cdn.waterfox.com/waterfox/releases/6.7.10/Linux_x86_64/waterfox-6.7.10.tar.bz2
         sha256: e22b00ec2c52b53d8d82791472a0e7d36c82ee8ef88f7aa6c112577453aaaeb7
         dest: waterfox
         x-checker-data:
