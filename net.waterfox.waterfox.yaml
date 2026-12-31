@@ -50,8 +50,8 @@ modules:
     sources:
       - type: archive
         only-arches: [x86_64]
-        url: https://cdn.waterfox.com/waterfox/releases/6.7.10/Linux_x86_64/waterfox-6.7.10.tar.bz2
-        sha256: e22b00ec2c52b53d8d82791472a0e7d36c82ee8ef88f7aa6c112577453aaaeb7
+        url: https://cdn.waterfox.com/waterfox/releases/6.7.11/Linux_x86_64/waterfox-6.7.11.tar.bz2
+        sha256: 6334cd7b033ff0d6353a2c75c5f112c87947d4f8d409d3a64233d31342b58fe6
         dest: waterfox
         x-checker-data:
           type: html
@@ -60,8 +60,8 @@ modules:
           pattern: <a href="(https://cdn\.waterfox\.com/waterfox/releases/([0-9\.]+)/Linux_x86_64/waterfox-[0-9\.]+\.tar\.bz2)"
       - type: archive
         only-arches: [aarch64]
-        url: https://cdn.waterfox.com/waterfox/releases/6.7.10/Linux_aarch64/waterfox-6.7.10.tar.bz2
-        sha256: ee1cd6e74604217472c8c55881efbd3915d69397ed9079e5b29548ded0ae7d36
+        url: https://cdn.waterfox.com/waterfox/releases/6.7.11/Linux_aarch64/waterfox-6.7.11.tar.bz2
+        sha256: c3dc604570950d6799a8e09b2d560737882cc273b314c1c3cfb8fa951f80841d
         dest: waterfox
         x-checker-data:
           type: html
